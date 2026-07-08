@@ -1,0 +1,22 @@
+{
+   "ActiveEmotionalView":"No Loops",
+   "Default View_ScaleFactor":"0.8",
+   "Default View_TopLeft":"-649,-170",
+   "ExpandedHierarchyInLayout":"",
+   "Interfaces View_ScaleFactor":"0.8",
+   "Interfaces View_TopLeft":"-660,-181",
+   "No Loops_ExpandedHierarchyInLayout":"",
+   "No Loops_Layout":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:21.0 threadsafe
+#  -string -flagsOSRD
+levelinfo -pg 1 0 0
+pagesize -pg 1 -db -bbox -sgen 0 0 0 10
+",
+   "No Loops_ScaleFactor":"1.25",
+   "No Loops_TopLeft":"-346,-72",
+   "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:21.0 threadsafe
+#  -string -flagsOSRD
+levelinfo -pg 1 0 10
+pagesize -pg 1 -db -bbox -sgen 0 0 10 10
+"
+}
+

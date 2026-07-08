@@ -1,0 +1,6 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/internspark-internship/Task-4/DFT_Physical_Verification.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module DFT_Design
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/internspark-internship/Task-4/DFT_Design_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module DFT_Design_tb
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/internspark-internship/Task-4/DFT_Physical_Verification/DFT_Physical_Verification.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl
